@@ -1,0 +1,47 @@
+{
+  "name": "rn-native-diagnostics",
+  "version": "0.1.0",
+  "description": "React Native + TypeScript cross-platform diagnostics SDK & reference app featuring native Swift/Kotlin bridge modules, offline sync queue, deep linking/push routing, performance telemetry, and mobile CI/CD.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup && tsc --emitDeclarationOnly",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run test && npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "typescript",
+    "swift",
+    "kotlin",
+    "native-modules",
+    "turbomodules",
+    "offline-sync",
+    "deep-linking",
+    "mobile-diagnostics",
+    "ci-cd"
+  ],
+  "author": "Zeeshan Ali",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.10.2",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.4"
+  }
+}
